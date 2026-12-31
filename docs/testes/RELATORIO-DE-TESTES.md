@@ -35,6 +35,20 @@ Os guias em PDF e DOCX mudaram em 30/12, depois do relatório original. Por isso
 
 O recálculo no LibreOffice **não foi repetido**: o programa não estava disponível. As 24 planilhas atuais têm o mesmo tamanho das de 23/12, o que indica, mas não prova, que não mudaram.
 
+### Troca de texto nos bumps, 31/12
+
+"Exclusiva" saiu dos guias, das planilhas e das capas. O guia do Controle Comercial ganhou o aviso de que a meta de 10 minutos é premissa. Depois da troca:
+
+| Teste | Resultado |
+|---|---|
+| Integridade dos 18 pacotes novos | 18 certos |
+| Busca por "exclusiv" em todos os arquivos dos pacotes | 0 ocorrência |
+| Conta independente × planilha de teste, 12 arquivos | 5.670 comparações, 0 divergência |
+| Páginas alteradas nos 12 guias em PDF | RFM: só a capa. Controle: capa e página 5 |
+| Troca na Cakto | 18 aulas com 1 pacote cada, o novo. Conferido no painel, não como comprador |
+
+As planilhas não foram recalculadas: só o texto mudou. Os códigos abaixo são dos pacotes novos.
+
 ### Pacotes dos bumps
 
 Conteúdo esperado de cada pacote individual, 5 arquivos:
@@ -53,12 +67,12 @@ Início do SHA-256 de cada pacote:
 
 | Nicho | RFM | Controle | Combo |
 |---|---|---|---|
-| consulta-particular | `802206795cae` | `e111214246f0` | `59428ec437e7` |
-| estetica-facial | `4c8ac46a6c5d` | `684b691a7cc5` | `79952ff172e5` |
-| fisioterapia-dor | `50fd098e574d` | `6a8e929ad6dc` | `3e1f7156bfca` |
-| generico-saude-estetica | `c92d631d4bdb` | `dc353b16fd32` | `cbe42b155103` |
-| odontologia-implante | `a44d4ac26c4b` | `d141ae138e34` | `34c4d0548492` |
-| oftalmologia | `f4a6d476f447` | `f9965fc610c1` | `19e700d2e329` |
+| consulta-particular | `bb1d50f984ae` | `3d1b7841c85e` | `c108b5ee04d6` |
+| estetica-facial | `d026dc4b02eb` | `a07fae83d42a` | `9b5483057b1d` |
+| fisioterapia-dor | `ce97e195ba57` | `4d223d71fad0` | `d364b4e05e2e` |
+| generico-saude-estetica | `397a3785373f` | `94b349628430` | `4219db9a4b3a` |
+| odontologia-implante | `70c243093b3e` | `9c7db5f74e84` | `715a71cd4b05` |
+| oftalmologia | `abc36f1a7f6a` | `bfdfbd73ecc4` | `197a3997d114` |
 
 Para repetir: `python3 testes/conferir_pacotes.py "<pasta 2-ORDER-BUMPS>"`.
 
