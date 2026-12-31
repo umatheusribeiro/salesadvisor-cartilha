@@ -4,11 +4,11 @@
 
 ## 1. Decisões do Matheus
 
-- [ ] Nicho do comprador: qual opção de entrega
-- [ ] Marca d'água: seguir sem ou implementar
-- [ ] Combo + individual: regra de devolução e quem confere
+- [x] Nicho do comprador: os 6 nichos, sem "exclusiva". 31/12
+- [ ] Marca d'água: autorizar ligar o recurso da Cakto
+- [x] Combo + individual: escolha de quem compra. 31/12
 - [ ] Reembolso dos bumps e prazo de resposta do suporte
-- [ ] Preços finais dos três bumps
+- [x] Preços finais: R$ 27,90, R$ 27,90 e R$ 37,90. 31/12
 - [ ] Prévia, textos do checkout e capas dos bumps aprovados
 - [ ] Manter ou pausar as vendas enquanto houver bloqueio aberto
 
