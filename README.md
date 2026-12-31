@@ -6,8 +6,30 @@ Um cérebro de atendimento para colocar na IA que você já usa. Você cola a me
 
 ## O que você precisa
 1. **`INSTRUCOES.txt`**, desta página: o jeito de pensar do SalesAdvisor.
-2. **`salesadvisor-base-<sua área>.txt`**: os scripts da sua área. Baixe na área de membros da Cartilha, em "Comece por aqui".
+2. **`salesadvisor-base-<sua área>.txt`**: os scripts da sua área. Vem no pacote do SalesAdvisor, na área de membros. Veja abaixo como achar.
 3. **`minha-clinica.txt`**, desta página: preencha com os dados da sua clínica.
+
+## Onde está a base da sua área
+1. Na área de membros da Cartilha, abra **00 · Comece por aqui** e a aula **Bônus: SalesAdvisor na sua IA**.
+2. Baixe **SalesAdvisor completo**. É um arquivo `.zip`, então abra no computador e extraia a pasta.
+3. Entre em `scripts-por-area` e pegue só o arquivo da sua área:
+
+| Sua área | Arquivo |
+|---|---|
+| Biomedicina estética | `salesadvisor-base-biomedicina-estetica.txt` |
+| Consultório médico | `salesadvisor-base-consultorio-medico.txt` |
+| Estética facial | `salesadvisor-base-estetica-facial.txt` |
+| Fisioterapia | `salesadvisor-base-fisioterapia.txt` |
+| Lash designer | `salesadvisor-base-lash.txt` |
+| Nail designer | `salesadvisor-base-nails.txt` |
+| Nutrição | `salesadvisor-base-nutricao.txt` |
+| Odontologia | `salesadvisor-base-odontologia.txt` |
+| Oftalmologia | `salesadvisor-base-oftalmologia.txt` |
+| Psicologia | `salesadvisor-base-psicologia.txt` |
+| Quiropraxia | `salesadvisor-base-quiropraxia.txt` |
+| Outros serviços de saúde e estética | `salesadvisor-base-geral.txt` |
+
+O pacote já traz também `INSTRUCOES.txt`, `minha-clinica.txt` e `TESTES.txt`, iguais aos desta página.
 
 Para baixar um arquivo daqui, abra o arquivo e clique no ícone de download. Para copiar o texto, use o ícone de copiar.
 
