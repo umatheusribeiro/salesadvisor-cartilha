@@ -42,6 +42,8 @@ Teste de arquivo e resposta de IA **não valem** como revisão clínica ou jurí
 
 Vale para guias, planilhas, página, anúncios e suporte.
 
+**Conferido em 31/12 na versão de oftalmologia:** o guia do RFM traz a ressalva ("não estatística de mercado"). O guia em PDF do Controle Comercial **não traz**. Incluir a frase nele exige refazer os 6 guias e os pacotes, então fica como pendência para a próxima versão.
+
 ## Limite do produto
 
 **A planilha organiza e a pessoa envia.** Não há envio automático de mensagens, e ele não deve ser acrescentado sem nova decisão e nova validação.
