@@ -44,7 +44,7 @@ Este documento é de controle interno do projeto. Quem comprou deve seguir o [RE
 | B6 | Revisão por nicho | Nenhuma revisão profissional documentada | Matheus indica quem revisa | Preencher `docs/conformidade.md` |
 | B7 | Validação jurídica | LGPD e publicidade de cada conselho sem parecer | Matheus indica o jurídico | Preencher `docs/conformidade.md` |
 | B8 | Excel e Google Planilhas | Planilhas só foram recalculadas no LibreOffice | Quem tiver acesso aos dois | Seguir o checklist de planilhas |
-| B9 | Criativo 10 | Diz "em PDF e no aplicativo", mas a entrega atual é em PDF | Matheus | Corrigir o texto ou decidir entregar o aplicativo |
+| B9 | Aplicativo nos criativos | O 10 diz "em PDF e no aplicativo", e os 05 e 14 mostram o aplicativo. A entrega atual é só em PDF | Matheus | Corrigir as peças ou decidir entregar o aplicativo |
 | B10 | Cópia do Drive | Tem versões antigas dos pacotes e está sem os `.txt` finais. O compartilhamento também precisa de revisão | Matheus, dono da pasta | Restringir o acesso e depois atualizar os arquivos |
 
 O produto já está à venda enquanto B1 a B8 continuam abertos. Manter ou pausar é decisão do Matheus.
