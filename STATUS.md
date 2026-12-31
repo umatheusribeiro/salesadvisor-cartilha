@@ -1,0 +1,65 @@
+# Status da Cartilha Comercial
+
+**Verificado em:** 31/12/2026. Vale para esta data. Se um arquivo mudar, a linha dele precisa ser conferida de novo.
+
+Este documento é de controle interno do projeto. Quem comprou deve seguir o [README](README.md).
+
+## O que cada palavra quer dizer
+
+| Estado | Só é marcado quando |
+|---|---|
+| Pronto para revisão | O arquivo existe, abre e está completo |
+| Aprovado | Matheus aprovou por escrito. Ordem para montar não conta como aprovação de texto ou arte |
+| Implementado | Está montado no lugar em que vai funcionar |
+| Testado | Existe registro com data, esperado e observado |
+| Publicado | Um comprador ou visitante consegue ver hoje |
+
+"Publicado" não quer dizer "aprovado" nem "testado". Há itens no ar que ainda têm pendência.
+
+## Estado por componente
+
+| Componente | Pronto para revisão | Aprovado | Implementado | Testado | Publicado | Evidência |
+|---|---|---|---|---|---|---|
+| Página de vendas | Sim | Sim, Matheus mandou publicar | Sim | Parcial: abre e leva ao checkout | Sim | ignislab.com.br/cartilha-comercial, 31/12 |
+| Checkout da Cartilha, R$ 47 | Sim | Sim | Sim | Parcial: abre e soma certo. Sem compra real | Sim | Total no Pix R$ 47,99, com R$ 0,99 de taxa, 31/12 |
+| Cartilha em PDF, 12 áreas | Sim | Formato PDF: sim. Conteúdo por área: sem revisão profissional | Sim, 12 aulas com 2 PDFs cada | Parcial: anexos vistos no painel | Sim | Painel da Cakto, 31/12 |
+| Planilha de atendimento | Sim | Sem registro | Sim, aula 13 | Não no Excel nem no Google Planilhas | Sim | Painel da Cakto, 31/12 |
+| SalesAdvisor | Sim | Formato de kit: sim | Sim, aula 14 | Sim no Claude. Não no ChatGPT nem no Gemini | Sim | Relatório de testes do SalesAdvisor |
+| Bump Reativação RFM, 6 nichos | Sim | Sem registro para prévia, textos e capa | Sim, 6 aulas | Parcial: LibreOffice e integridade | Sim | Painel e relatório de testes |
+| Bump Controle Comercial, 6 nichos | Sim | Sem registro para prévia, textos e capa | Sim, 6 aulas | Parcial: LibreOffice e integridade | Sim | Painel e relatório de testes |
+| Combo dos dois bumps, 6 nichos | Sim | Sem registro | Sim, 6 aulas | Parcial: integridade | Sim | Painel e relatório de testes |
+| Marca d'água com nome e CPF | Não | Não | Não: os PDFs atuais saem sem marca | Não | Não | 0 ocorrência de "CPF" nos 36 PDFs finais |
+| Criativos da rodada 2 | Sim, 25 arquivos | Não | Não | Não | Não | Índice de criativos |
+| Campanha | Não se aplica | Não | Não | Não | Não | Nada foi ativado |
+
+## Bloqueios para lançar
+
+| # | Bloqueio | Por que trava | Responsável | Próximo passo |
+|---|---|---|---|---|
+| B1 | Nicho do comprador | A capa dos guias dos bumps diz "Versão exclusiva" do nicho, mas quem compra vê os 6 nichos | Matheus | Escolher uma das opções em `docs/entrega-e-checkout.md` |
+| B2 | Marca d'água | Não existe hoje e não há prova de que a Cakto aplique sozinha | Matheus | Decidir se segue sem marca ou se quer implementar |
+| B3 | Combo + individual | O checkout deixa marcar tudo. A única proteção é o aviso no texto | Matheus | Aprovar a regra para valor pago em dobro |
+| B4 | Preços dos bumps | R$ 27,90, R$ 27,90 e R$ 37,90 estão ativos. Um documento antigo do site cita R$ 19,90 e R$ 14,90 | Matheus | Confirmar o conjunto final |
+| B5 | Compra real | Ninguém comprou para provar e-mail, acesso e download | Matheus | Fazer uma compra de teste no Pix |
+| B6 | Revisão por nicho | Nenhuma revisão profissional documentada | Matheus indica quem revisa | Preencher `docs/conformidade.md` |
+| B7 | Validação jurídica | LGPD e publicidade de cada conselho sem parecer | Matheus indica o jurídico | Preencher `docs/conformidade.md` |
+| B8 | Excel e Google Planilhas | Planilhas só foram recalculadas no LibreOffice | Quem tiver acesso aos dois | Seguir o checklist de planilhas |
+| B9 | Criativo 10 | Diz "em PDF e no aplicativo", mas a entrega atual é em PDF | Matheus | Corrigir o texto ou decidir entregar o aplicativo |
+| B10 | Cópia do Drive | Tem versões antigas dos pacotes e está sem os `.txt` finais. O compartilhamento também precisa de revisão | Matheus, dono da pasta | Restringir o acesso e depois atualizar os arquivos |
+
+O produto já está à venda enquanto B1 a B8 continuam abertos. Manter ou pausar é decisão do Matheus.
+
+## Onde está cada detalhe
+
+Os quatro PRs são independentes. Cada arquivo abaixo passa a existir quando o PR dele for aceito.
+
+| Arquivo | Conteúdo | PR |
+|---|---|---|
+| `docs/inventario.md` | Repositório, Drive e Cakto comparados | 1 |
+| `docs/O-QUE-FALTA.md` | Checklist antigo reconciliado | 1 |
+| `docs/salesadvisor-fontes.md` | Nomes, formatos e conversão das bases | 2 |
+| `docs/entrega-e-checkout.md` | Opções e decisões abertas | 2 |
+| `docs/testes/` | Relatórios e checklists de teste | 3 |
+| `docs/conformidade.md` | Revisão por nicho e jurídico | 3 |
+| `docs/criativos.md` | Índice dos criativos | 4 |
+| `docs/pre-lancamento.md` | Checklist final | 4 |
