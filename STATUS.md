@@ -28,7 +28,7 @@ Este documento é de controle interno do projeto. Quem comprou deve seguir o [RE
 | Bump Reativação RFM, 6 nichos | Sim | Sem registro para prévia, textos e capa | Sim, 6 aulas | Parcial: LibreOffice e integridade | Sim | Painel e relatório de testes |
 | Bump Controle Comercial, 6 nichos | Sim | Sem registro para prévia, textos e capa | Sim, 6 aulas | Parcial: LibreOffice e integridade | Sim | Painel e relatório de testes |
 | Combo dos dois bumps, 6 nichos | Sim | Sem registro | Sim, 6 aulas | Parcial: integridade | Sim | Painel e relatório de testes |
-| Marca d'água com nome e CPF | Não | Não | Não: os PDFs atuais saem sem marca | Não | Não | 0 ocorrência de "CPF" nos 36 PDFs finais |
+| Marca d'água com dados do comprador | Sim, recurso da Cakto | Não | Não: a opção existe e está desligada | Não | Não | Painel da Cakto, Proteção de Conteúdo, 31/12 |
 | Criativos da rodada 2 | Sim, 25 arquivos | Não | Não | Não | Não | Índice de criativos |
 | Campanha | Não se aplica | Não | Não | Não | Não | Nada foi ativado |
 
@@ -36,10 +36,10 @@ Este documento é de controle interno do projeto. Quem comprou deve seguir o [RE
 
 | # | Bloqueio | Por que trava | Responsável | Próximo passo |
 |---|---|---|---|---|
-| B1 | Nicho do comprador | A capa dos guias dos bumps diz "Versão exclusiva" do nicho, mas quem compra vê os 6 nichos | Matheus | Escolher uma das opções em `docs/entrega-e-checkout.md` |
-| B2 | Marca d'água | Não existe hoje e não há prova de que a Cakto aplique sozinha | Matheus | Decidir se segue sem marca ou se quer implementar |
-| B3 | Combo + individual | O checkout deixa marcar tudo. A única proteção é o aviso no texto | Matheus | Aprovar a regra para valor pago em dobro |
-| B4 | Preços dos bumps | R$ 27,90, R$ 27,90 e R$ 37,90 estão ativos. Um documento antigo do site cita R$ 19,90 e R$ 14,90 | Matheus | Confirmar o conjunto final |
+| B1 | Nicho do comprador | **Resolvido em 31/12.** Matheus decidiu manter os 6 nichos e tirar "exclusiva". Guias, planilhas, capas e os 18 pacotes foram trocados na Cakto | — | — |
+| B2 | Marca d'água | A Cakto tem o recurso, mas ele está desligado. Vale para PDF da área de membros. Não há prova de que marque PDF dentro de `.zip` | Matheus | Autorizar ligar e escolher os dados exibidos |
+| B3 | Combo + individual | **Decidido em 31/12.** A escolha é de quem compra, e o texto do checkout avisa. Falta a regra de reembolso dos bumps | Matheus | Definir o reembolso dos bumps |
+| B4 | Preços dos bumps | **Resolvido em 31/12.** Matheus confirmou R$ 27,90 cada um e R$ 37,90 o combo | — | — |
 | B5 | Compra real | Ninguém comprou para provar e-mail, acesso e download | Matheus | Fazer uma compra de teste no Pix |
 | B6 | Revisão por nicho | Nenhuma revisão profissional documentada | Matheus indica quem revisa | Preencher `docs/conformidade.md` |
 | B7 | Validação jurídica | LGPD e publicidade de cada conselho sem parecer | Matheus indica o jurídico | Preencher `docs/conformidade.md` |
@@ -47,7 +47,7 @@ Este documento é de controle interno do projeto. Quem comprou deve seguir o [RE
 | B9 | Aplicativo nos criativos | O 10 diz "em PDF e no aplicativo", e os 05 e 14 mostram o aplicativo. A entrega atual é só em PDF | Matheus | Corrigir as peças ou decidir entregar o aplicativo |
 | B10 | Cópia do Drive | Tem versões antigas dos pacotes e está sem os `.txt` finais. O compartilhamento também precisa de revisão | Matheus, dono da pasta | Restringir o acesso e depois atualizar os arquivos |
 
-O produto já está à venda enquanto B1 a B8 continuam abertos. Manter ou pausar é decisão do Matheus.
+O produto já está à venda enquanto B2 e B5 a B8 continuam abertos. Manter ou pausar é decisão do Matheus.
 
 ## Onde está cada detalhe
 

@@ -21,11 +21,11 @@ Os três já estão em uso. Falta o registro da aprovação.
 
 ## Aguardando decisão ou acesso do Matheus
 
-- [ ] **Como o comprador recebe só o nicho dele.** Hoje vê os 6
-- [ ] **Marca d'água com nome e CPF.** O item antigo falava em placeholder. Os PDFs atuais não têm nem isso: saem sem marca
-- [ ] **Bloqueio de combo + individual.** Nenhum bloqueio encontrado. O checkout permite marcar tudo
-- [ ] **Regra para devolver valor pago em dobro**
-- [ ] **Preços finais.** Ativos hoje: RFM R$ 27,90, Controle R$ 27,90, Combo R$ 37,90. A trilha antiga do site cita R$ 19,90 e R$ 14,90, para outra dupla de bumps
+- [x] **Nicho dos bumps.** Decidido em 31/12: quem compra recebe os 6, e "exclusiva" saiu dos materiais
+- [ ] **Marca d'água.** A Cakto tem o recurso, desligado. Falta Matheus autorizar
+- [x] **Combo + individual.** Decidido em 31/12: a escolha é de quem compra
+- [ ] **Reembolso dos bumps**, inclusive quando a pessoa pedir de volta o valor duplicado
+- [x] **Preços finais.** Confirmados em 31/12: RFM R$ 27,90, Controle R$ 27,90, Combo R$ 37,90
 - [ ] **Compra real de teste**, para provar pagamento, e-mail, acesso e download
 
 ## Revisão e teste
