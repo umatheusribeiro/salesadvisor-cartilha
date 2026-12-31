@@ -1,12 +1,12 @@
-# Entrega e checkout: decisões em aberto
+# Entrega e checkout: decisões
 
 **Conferido em:** 31/12/2026
 
-Aqui estão opções, não decisões. **Todas aguardam Matheus.** Nada na Cakto, na copy ou no checkout foi alterado por causa deste documento.
+**D1, D3 e D5 foram decididas por Matheus em 31/12.** D2 e D4 continuam abertas. Checkout e preços não foram alterados.
 
 ## D1. Como o comprador recebe só o nicho dele
 
-**Hoje:** cada bump tem uma área de membros com 6 aulas, uma por nicho. Quem compra vê e pode baixar as 6. A capa dos guias diz "Versão exclusiva" do nicho.
+**Hoje:** cada bump tem uma área de membros com 6 aulas, uma por nicho. Quem compra vê e pode baixar as 6. A capa dos guias dizia "Versão exclusiva" do nicho.
 
 | Opção | A favor | Contra |
 |---|---|---|
@@ -15,20 +15,22 @@ Aqui estão opções, não decisões. **Todas aguardam Matheus.** Nada na Cakto,
 | C. Perguntar o nicho e liberar na mão | Entrega só a versão certa | Trabalho manual e atraso no acesso |
 | D. Automatizar por webhook | Entrega certa e automática | Precisa de desenvolvimento, e o recurso na Cakto não foi confirmado |
 
-**Decisão:** aguardando Matheus.
+**Decisão, 31/12:** opção A. O texto saiu dos guias, das planilhas e das capas, e os 18 pacotes foram trocados na Cakto.
 
 ## D2. Marca d'água com nome e CPF
 
 **Hoje:** os 12 guias dos bumps e os 24 PDFs da Cartilha saem **sem marca d'água**. O gerador dos bumps aceita nome e CPF, mas não está ligado à Cakto.
 
-**Não confirmado:** se a Cakto aplica os dados do comprador no PDF sozinha. Os bumps são entregues em `.zip`; mesmo que ela marque PDFs, falta provar que marcaria um PDF dentro do pacote.
+**Confirmado no painel em 31/12:** a Cakto tem "Marca d'água em ebooks", em Área de Membros > Configurações > Proteção de Conteúdo. A descrição diz que aplica os dados do comprador em todas as páginas dos PDFs da área de membros. Dá para escolher e-mail, nome ou CPF. Está desligada.
 
-**Como confirmar:** perguntar ao suporte da Cakto e conferir o arquivo baixado numa compra real.
+**Não confirmado:** se marca um PDF dentro de `.zip`, que é como os bumps são entregues.
+
+**Como confirmar:** ligar e conferir os arquivos baixados na compra de teste.
 
 | Opção | Observação |
 |---|---|
 | A. Vender sem marca | É a situação atual |
-| B. Usar recurso da Cakto, se existir | Pode exigir enviar o PDF fora do `.zip` |
+| B. Ligar o recurso da Cakto | Cobre os PDFs da Cartilha. Nos bumps, pode exigir o PDF fora do `.zip` |
 | C. Gerar por comprador | Precisa de desenvolvimento e tratamento de CPF conforme a LGPD |
 
 **Decisão:** aguardando Matheus.
@@ -44,7 +46,7 @@ Quem marca os três paga R$ 93,70 em bumps. O combo sozinho custa R$ 37,90 e já
 2. Avisar a pessoa e devolver o valor dos individuais.
 3. Manter o acesso ao combo.
 
-**Decisão:** aguardando Matheus aprovar a regra, o prazo e quem confere.
+**Decisão, 31/12:** a escolha é de quem compra. Não haverá conferência diária. A proposta acima não foi adotada.
 
 ## D4. Suporte e reembolso
 
@@ -53,7 +55,7 @@ Quem marca os três paga R$ 93,70 em bumps. O combo sozinho custa R$ 37,90 e já
 | Canal de suporte | E-mail definido por Matheus em 30/12 e publicado no rodapé da página |
 | Reembolso da Cartilha | A página promete 7 dias |
 | Reembolso dos bumps | **Aberto.** Não há regra escrita |
-| Compra duplicada | **Aberto.** Ver D3 |
+| Compra duplicada | A escolha é de quem compra. Pedido de reembolso segue a regra dos bumps, ainda aberta |
 | Prazo de resposta | **Aberto** |
 
 ## D5. Preços finais
@@ -64,6 +66,5 @@ Quem marca os três paga R$ 93,70 em bumps. O combo sozinho custa R$ 37,90 e já
 | Copy do checkout | R$ 27,90 | Controle Comercial, R$ 27,90 | R$ 37,90 |
 | Trilha antiga do site | R$ 19,90 | Anti-falta, R$ 14,90 | Não cita |
 
-A página de vendas não mostra preço de bump. Os valores ativos seguem a copy, mas falta Matheus confirmar que são os finais.
-
-**Decisão:** aguardando Matheus. Copy e checklist só mudam depois disso.
+A página de vendas não mostra preço de bump. 
+**Decisão, 31/12:** valem os preços ativos, R$ 27,90, R$ 27,90 e R$ 37,90.
