@@ -17,7 +17,7 @@ Este repositório é público. Por isso não há links nem códigos do Drive aqu
 |---|---|---|---|---|
 | Cartilha completa, 12 áreas | PDFs de 23/12, tamanho diferente | 12 PDFs de 30/12 | 1 por aula, aulas 1 a 12 | Pronto. Depende de revisão profissional |
 | Folhas de bolso, 12 áreas | PDFs de 23/12, tamanho diferente | 12 PDFs de 30/12 | 1 por aula, aulas 1 a 12 | Pronto. Depende de revisão profissional |
-| PDFs por módulo | 9 por área | Não fazem parte da pasta de envio | Os 8 módulos têm 1 aula cada; anexos não conferidos nesta rodada | Conferir se devem ser entregues |
+| PDFs por módulo | 9 por área | Não fazem parte da pasta de envio | Módulos 03 a 08: aula só com texto, que manda usar a Cartilha completa. 01 e 02 não foram lidos | Não são entregues. Decidir se devem ser |
 | Planilha de atendimento | Mesmo tamanho | `planilha-de-atendimento.xlsx` | Aula 13 | Pronto. Falta teste no Excel e no Google Planilhas |
 | Bases do SalesAdvisor | 12 em `.md` | 12 em `.txt`, mesmo conteúdo | Dentro do pacote da aula 14 | Pronto |
 | Pacote do SalesAdvisor | Não está | `salesadvisor-completo.zip`, 16 arquivos | Aula 14, 71,2 KB | Pronto. Testado no Claude |
