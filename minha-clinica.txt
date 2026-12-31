@@ -1,26 +1,23 @@
 # Minha clínica
 
-Preencha o que souber. Quanto mais completo, menos campos em branco nas respostas.
-Não coloque aqui dados de pacientes: nome, documento, foto, exame ou conversa.
+O jeito mais fácil: escreva para o seu conselheiro "vamos começar, me entreviste" e cole aqui a ficha que ele montar.
+Não coloque dados de pacientes: nome, telefone, documento, foto, exame ou conversa.
 
-- **Nome da clínica:**
-- **Quem atende as mensagens:**
-- **Profissional responsável:**
-- **Cidade e bairro:**
-- **Dias e horários de atendimento:**
-- **Tom de voz** (ex.: próximo e direto):
+Nome da clínica:
+Área:
+Cidade e bairro:
+Quem responde as mensagens:
+Tom de voz:
 
-## Serviços
-| Serviço | Valor ou faixa | O que inclui | O que faz o valor variar |
-|---|---|---|---|
-|  |  |  |  |
-
-## Condições reais
-- **Formas de pagamento:**
-- **Desconto ou condição que existe de verdade:**
-- **Regra de remarcação e falta:**
-
-## Frases que travam o nosso atendimento
+Serviços mais procurados (valor ou faixa, o que inclui, o que faz variar):
 1.
 2.
 3.
+
+Formas de pagamento:
+Condições que existem de verdade:
+Dias e horários de atendimento:
+Regra de remarcação e falta:
+
+Onde as conversas mais travam:
+Frase que os pacientes costumam dizer:

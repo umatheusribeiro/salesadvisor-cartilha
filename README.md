@@ -1,52 +1,49 @@
-# SalesAdvisor · Cartilha Comercial
+# Conselheiro de Vendas · Cartilha Comercial
 
-Um cérebro de atendimento para colocar na IA que você já usa. Você cola a mensagem do paciente e ele sugere a resposta e o próximo passo, no padrão da Cartilha.
+Um conselheiro para colocar na IA que você já usa. Você conta a conversa que travou. Ele mostra o que pode estar travando, o caminho e o que perguntar. **Quem fala com o paciente é você.**
 
-**Você sempre revisa antes de enviar.** Ele não responde sozinho no WhatsApp.
+## O que é esta página
+O GitHub é como uma pasta na internet que a sua IA consegue ler. Esta pasta já vem pronta. Você faz uma cópia só sua e conecta na sua IA. Não precisa saber programar.
 
-## O que você precisa
-1. **`INSTRUCOES.txt`**, desta página: o jeito de pensar do SalesAdvisor.
-2. **`salesadvisor-base-<sua área>.txt`**: os scripts da sua área. Baixe na área de membros da Cartilha, em "Comece por aqui".
-3. **`minha-clinica.txt`**, desta página: preencha com os dados da sua clínica.
+| Arquivo | Para que serve |
+|---|---|
+| `INSTRUCOES.txt` | Ensina a IA a ser o seu conselheiro |
+| `minha-clinica.txt` | Conta como é a sua clínica |
+| `TESTES.txt` | Mostra se ficou tudo certo |
 
-Para baixar um arquivo daqui, abra o arquivo e clique no ícone de download. Para copiar o texto, use o ícone de copiar.
+Falta um arquivo, que fica na área de membros da Cartilha: `salesadvisor-base-<sua área>.txt`, com os scripts da sua área.
 
-Os nomes dos botões podem mudar um pouco conforme a versão. Escolha **uma** das opções abaixo.
+## Passo a passo
+1. **Crie sua conta** em [github.com/signup](https://github.com/signup). É grátis.
+2. **Faça sua cópia.** Volte a esta página, clique no botão verde **Use this template** e em **Create a new repository**. Dê um nome, marque **Private** e clique em **Create repository**.
+   - Marque sempre **Private**: a sua cópia vai guardar valores da clínica e os scripts da Cartilha.
+   - Não use o botão **Fork**: a cópia dele fica pública.
+3. **Coloque os scripts.** Na sua cópia, clique em **Add file**, depois em **Upload files**. Solte o arquivo `salesadvisor-base-<sua área>.txt` e clique em **Commit changes**, que quer dizer salvar.
+4. **Conecte na sua IA.** Nas configurações da IA, procure por conectores ou aplicativos e escolha **GitHub**. Libere só essa pasta.
+   - Não achou? Na sua cópia, clique em **Code** e em **Download ZIP**. Abra o arquivo baixado e anexe os `.txt` na sua IA.
+5. **Crie o projeto** com o nome "Conselheiro de Vendas" e adicione a pasta ou os arquivos. No campo de instruções, escreva: `Siga o arquivo INSTRUCOES.txt em todas as respostas.` Sem projetos na sua IA? Abra uma conversa só para isso e mande essa mesma frase.
+6. **Apresente sua clínica.** Escreva: `Vamos começar, me entreviste.` No fim, copie a ficha. Na sua cópia, abra `minha-clinica.txt`, clique no lápis, cole e salve em **Commit changes**. Se a sua IA não atualizar sozinha, sincronize ou anexe o arquivo de novo.
 
-## ChatGPT
-1. No menu lateral, clique em **Novo projeto** e dê o nome "SalesAdvisor".
-2. Nas opções do projeto, abra as **instruções** e cole todo o texto de `INSTRUCOES.txt`.
-3. Em **arquivos**, adicione `salesadvisor-base-<sua área>.txt` e `minha-clinica.txt`.
-4. Abra uma conversa dentro do projeto e cole a mensagem do paciente.
+Os nomes dos botões podem mudar conforme a IA e o plano.
 
-O plano gratuito limita a quantidade de arquivos por projeto e por dia. Estes dois cabem.
+## Como conversar com ele
+> Ela perguntou o preço, eu respondi, e ela disse que vai pensar. O que eu faço?
 
-## Claude
-1. Em **Projetos**, clique em **Novo projeto** e dê o nome "SalesAdvisor".
-2. Em **instruções**, cole todo o texto de `INSTRUCOES.txt`.
-3. Em **arquivos** ou conhecimento do projeto, adicione `salesadvisor-base-<sua área>.txt` e `minha-clinica.txt`.
-4. Abra uma conversa dentro do projeto e cole a mensagem do paciente.
+> Tenho uma avaliação às 15h com uma pessoa que está com medo. Me ajuda a me preparar?
 
-Quem usa skills no Claude pode usar a pasta `skill/salesadvisor`. Coloque os dois arquivos `.txt` dentro dela antes de enviar.
+> Essa conversa morreu aqui. Onde eu errei?
 
-## Gemini
-1. No menu lateral, abra **Gems** e clique em **Novo Gem**. Nome: "SalesAdvisor".
-2. Em **instruções**, cole todo o texto de `INSTRUCOES.txt`.
-3. Em **conhecimento**, adicione `salesadvisor-base-<sua área>.txt` e `minha-clinica.txt`. Salve.
-4. Abra o Gem e cole a mensagem do paciente.
-
-## Qualquer outra IA
-Abra uma conversa nova, cole `INSTRUCOES.txt`, anexe os dois arquivos e depois cole a mensagem do paciente.
-
-## Como pedir
-> Área: estética facial. A paciente perguntou o preço, eu respondi e ela disse "vou pensar". Quero marcar a avaliação.
+## Cada um no seu papel
+- **Cartilha:** ensina o método.
+- **Aplicativo:** dá a mensagem pronta, na hora da correria.
+- **Conselheiro:** ajuda você a pensar quando a conversa sai do roteiro.
 
 ## Cuidados
-- Tire nome completo, telefone, documento, foto e informação de saúde antes de colar a conversa.
-- Confira valores, prazos e regras do seu conselho profissional antes de enviar.
-- A IA pode errar. O SalesAdvisor não faz diagnóstico, não orienta tratamento e não garante venda ou agendamento.
+- Tire nome completo, telefone, documento, foto e informação de saúde antes de contar a conversa.
+- Confira valores, prazos e as regras do seu conselho profissional.
+- A IA pode errar. O conselheiro não faz diagnóstico, não orienta tratamento e não garante venda ou agendamento.
 
-Antes de usar com pacientes, faça os testes de `TESTES.txt`.
+Antes de usar no dia a dia, faça os testes de `TESTES.txt`.
 
 ---
 Ignis Labs · Material de apoio da Cartilha Comercial. Uso por quem comprou e pela equipe da clínica. Não revenda.
